@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+/* WRAPPER */
+
+.wrapper {
+  width: 1095px;
+  margin: 0 auto;
+  border: 1px solid red;
+}
+
+/* FONTS */
+
+body {
+  font-family: TS-Reg, sans-serif;
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 54px;
+  font-family: TS-Med, sans-serif;
+  font-weight: bold;
+}
+
+/* HEADER */
+
+header {
+  height: 60px;
+  border-bottom: 1px solid lightgray;
+}
+
+header > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+header img {
+  height: 40px;
+}
+
+header nav {
+  display: flex;
+  font-size: 17px;
+  gap: 20px;
+  align-items: center;
+}
+
+header nav button {
+  background-color: black;
+  font-size: 16px;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  padding: 10px 20px;
+}
+
+/* MAIN */
+
+main {
+  padding-top: 30px;
+}
+
+.main-title {
+  display: flex;
+  gap: 10px;
+  font-family: TS-Med, sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  margin-bottom: 20px;
+}
+
+.main-title div:nth-child(1) {
+  color: #ff5c5d;
+}
+
+.main-tagline {
+  display: flex;
+  gap: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.main-navigation {
+  /* border: 2px solid purple; */
+  height: 60px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.main-navigation > div {
+  border: 1px solid black;
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* PICTURES */
+
+.main-pictures-div {
+  /* background-color: blue; */
+  height: 430px;
+  display: flex;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.main-pictures-div img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.main-pictures-left {
+  /* background-color: red; */
+  flex: 1;
+}
+
+.main-pictures-right {
+  /* background-color: aquamarine; */
+  width: 480px;
+}
+
+.right-column-up {
+  /* background-color: deeppink; */
+  height: calc(50% - 1px);
+  margin-bottom: 2px;
+}
+
+.right-column-down {
+  /* background-color: chartreuse; */
+  height: calc(50% - 1px);
+}
+
+/* PICTURES */
+
+.main-legend {
+  border: 2px solid blue;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #545454;
+  margin-bottom: 50px;
+}
+
+.main-legend-arbo-left {
+  display: flex;
+  gap: 7px;
+}
+
+/* PARIS */
+
+.main-paris-3-parts {
+  border: cadetblue;
+  height: 475px;
+}
